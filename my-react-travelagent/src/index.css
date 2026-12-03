@@ -1,0 +1,66 @@
+
+.app {
+  min-height: 100vh;
+  padding: 30px;
+  background: #f5f7fa;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.app-header h1 {
+  font-size: 30px;
+  color: #263238;
+  margin: 0 0 8px;
+}
+
+.app-header p {
+  color: #7b8490;
+  font-size: 14px;
+  margin: 0;
+}
+
+.travel-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(320px, 0.9fr);
+  gap: 25px;
+  max-width: 1500px;
+  margin: auto;
+  align-items: start;
+}
+
+.result-section {
+  min-width: 0;
+}
+
+.form-section {
+  min-width: 0;
+}
+
+/* Responsive */
+
+@media (max-width: 640px) {
+
+  .app {
+    padding: 18px;
+  }
+
+  .travel-layout {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .app {
+    padding: 12px;
+  }
+
+  .app-header h1 {
+    font-size: 24px;
+  }
+
+}

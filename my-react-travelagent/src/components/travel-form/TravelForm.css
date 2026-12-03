@@ -1,0 +1,92 @@
+
+.travel-form-container {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+  box-sizing: border-box;
+}
+
+.travel-form-container h2 {
+  text-align: center;
+  color: #2563eb;
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.travel-form-container p {
+  text-align: center;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.travel-form-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  margin-top: 25px;
+}
+
+.travel-form-container label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.travel-form-container input,
+.travel-form-container select {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 13px;
+  background: #ffffff;
+  color: #334155;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.travel-form-container input:focus,
+.travel-form-container select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.travel-form-container button {
+  width: 100%;
+  margin-top: 15px;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.travel-form-container button:hover {
+  background: #1d4ed8;
+}
+
+.travel-form-container button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.travel-form-container .error {
+  color: red;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .travel-form-container {
+    padding: 20px;
+  }
+}

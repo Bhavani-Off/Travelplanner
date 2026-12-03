@@ -1,0 +1,162 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+body {
+  background: #f5f7fa;
+}
+
+.app {
+  width: 100%;
+  min-height: 100vh;
+  padding: 25px 35px;
+}
+
+/* MAIN TWO-COLUMN LAYOUT */
+.travel-layout {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+  width: 100%;
+  max-width: 1800px;
+  margin: 0 auto;
+  align-items: start;
+}
+
+.form-section {
+  grid-column: 1;
+  min-width: 0;
+}
+
+.result-section {
+  grid-column: 2;
+  min-width: 0;
+}
+
+/* WELCOME CARD */
+
+.welcome-card {
+  width: 100%;
+  min-height: 550px;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+}
+
+.welcome-image {
+  margin: 30px 0;
+}
+
+.globe {
+  font-size: 75px;
+}
+
+.plane {
+  font-size: 45px;
+  margin-left: 20px;
+}
+
+.welcome-label {
+  display: block;
+  color: #c18b22;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.welcome-card h2 {
+  margin: 15px 0;
+  font-size: 25px;
+  color: #263238;
+}
+
+.welcome-description {
+  max-width: 450px;
+  margin: 0 auto 30px;
+  color: #7b8490;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.welcome-steps {
+  max-width: 450px;
+  margin: auto;
+  text-align: left;
+}
+
+.welcome-step {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.step-number {
+  width: 42px;
+  height: 42px;
+  min-width: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff5df;
+  color: #b77b0c;
+  border-radius: 12px;
+  font-weight: 700;
+}
+
+.welcome-step h4 {
+  font-size: 13px;
+  color: #34414b;
+}
+
+.welcome-step p {
+  font-size: 11px;
+  color: #8a949e;
+  margin-top: 5px;
+}
+
+.welcome-footer {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #edf0f2;
+  color: #87929d;
+  font-size: 12px;
+}
+
+/* MOBILE */
+
+@media (max-width: 640px) {
+  .travel-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .form-section,
+  .result-section {
+    grid-column: 1;
+  }
+}
+
+@media (max-width: 480px) {
+  .app {
+    padding: 12px;
+  }
+
+  .welcome-card {
+    padding: 25px 18px;
+  }
+}
